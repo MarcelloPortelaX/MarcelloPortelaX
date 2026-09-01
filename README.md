@@ -31,7 +31,7 @@ ajudem outras pessoas a pensar e decidir melhor.
 
 No Projeto Demeter, transformo perguntas florestais em software: do dado biométrico
 e geoespacial à simulação, visualização e validação. Meu trabalho combina pesquisa,
-extensão, liderança e implementação — com C++, Unreal Engine, Python, SIG e
+extensão, liderança e implementação. Com C++, Unreal Engine, Python, SIG e
 documentação como partes do mesmo raciocínio.
 
 Começo definindo a pergunta, o público e o limite da decisão. Em seguida localizo a
@@ -42,8 +42,7 @@ valido o comportamento específico e registro o que ainda não foi demonstrado.
 
 No LEMAF, trabalho com manejo, inventário e dados florestais; no NEMAF, coordeno
 comunicação técnico-científica; na Enactus UFLA, participo da gestão e do Projeto
-Recriar. Também integrei a organização do VII MensuFlor e o Bootcamp de Ideação do
-IpêTech/UFLA. Essas experiências me ensinaram a traduzir perguntas entre áreas,
+Recriar. Também integrei a organização do VII MensuFlor e o diversos eventos da área agroflorestal na Universidade Federal de Lavras. Essas experiências me ensinaram a traduzir perguntas entre áreas,
 alinhar pessoas e transformar uma ideia em entrega verificável.
 
 ## Projetos em destaque
