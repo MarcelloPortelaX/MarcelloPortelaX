@@ -1,82 +1,72 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
   <title id="title">Marcello Portela — ecossistema Demeter</title>
-  <desc id="desc">Composição topográfica com árvore procedural, nós de dados e referências a GIS e engenharia florestal</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#04110d"/>
-      <stop offset="0.46" stop-color="#0b2d20"/>
-      <stop offset="1" stop-color="#061a13"/>
-    </linearGradient>
-    <radialGradient id="halo" cx="72%" cy="46%" r="54%">
-      <stop offset="0" stop-color="#5df0a5" stop-opacity=".25"/>
-      <stop offset=".58" stop-color="#5df0a5" stop-opacity=".06"/>
-      <stop offset="1" stop-color="#5df0a5" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="canopy" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#2c9b6a"/>
-      <stop offset="1" stop-color="#9df2bd"/>
-    </linearGradient>
-    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
-      <path d="M38 0H0V38" fill="none" stroke="#baf8d6" stroke-opacity=".075" stroke-width="1"/>
-      <circle cx="2" cy="2" r="1.2" fill="#d8ffe9" fill-opacity=".2"/>
-    </pattern>
-    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="10"/>
-    </filter>
-  </defs>
+  <desc id="desc">Prancha vetorial de engenharia florestal com árvore assimétrica, curvas de nível e grade cartográfica</desc>
 
-  <rect width="1600" height="520" rx="32" fill="url(#bg)"/>
-  <rect width="1600" height="520" rx="32" fill="url(#halo)"/>
-  <rect width="1600" height="520" rx="32" fill="url(#grid)"/>
+  <rect width="1600" height="520" rx="28" fill="#071a12"/>
+  <rect x="818" y="34" width="716" height="452" rx="20" fill="#0a2419" stroke="#4eaa7b" stroke-opacity=".42"/>
 
-  <g fill="none" stroke="#94efba" stroke-opacity=".17" stroke-width="2">
-    <path d="M-60 420C120 300 245 470 430 352S760 238 940 350s320 120 730-94"/>
-    <path d="M-40 458C145 345 275 505 465 394s325-110 492 2 345 92 711-120"/>
-    <path d="M40 350c160-110 290 70 450-30s278-150 447-43 336 65 650-126"/>
-    <path d="M180 520c75-120 186-168 302-135s172 5 254-84 174-126 304-102"/>
+  <!-- Curvas de nível desenhadas para esta capa, sem textura raster ou efeito de brilho. -->
+  <g fill="none" stroke="#93dfb3" stroke-opacity=".16" stroke-width="2">
+    <path d="M-80 412C120 278 254 484 444 354S760 220 956 336s350 138 770-104"/>
+    <path d="M-64 454C126 326 278 510 468 388s326-112 506 8 352 102 722-126"/>
+    <path d="M40 354c158-110 292 64 450-34s288-150 458-38 334 54 666-148"/>
+    <path d="M144 508c94-126 210-164 330-132s174 6 260-86 184-132 326-100"/>
+    <path d="M-30 302C122 210 238 334 370 250s250-128 396-64"/>
   </g>
 
-  <g transform="translate(1060 72)">
-    <circle cx="205" cy="190" r="168" fill="#5df0a5" opacity=".045" filter="url(#soft)"/>
-    <g fill="none" stroke="#a8f5c9" stroke-opacity=".22" stroke-width="2">
-      <ellipse cx="205" cy="190" rx="205" ry="94" transform="rotate(-18 205 190)"/>
-      <ellipse cx="205" cy="190" rx="174" ry="72" transform="rotate(31 205 190)"/>
-      <ellipse cx="205" cy="190" rx="132" ry="55" transform="rotate(-52 205 190)"/>
+  <!-- Grade de referência cartográfica. -->
+  <g stroke="#b7f2cf" stroke-opacity=".10" stroke-width="1">
+    <path d="M850 104H1502M850 174H1502M850 244H1502M850 314H1502M850 384H1502M850 454H1502"/>
+    <path d="M920 54V466M1000 54V466M1080 54V466M1160 54V466M1240 54V466M1320 54V466M1400 54V466M1480 54V466"/>
+  </g>
+
+  <!-- Árvore assimétrica em traço: estrutura, medidas e folhas pontuais. -->
+  <g transform="translate(1050 56)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#d8f6e3" stroke-width="9">
+      <path d="M218 384V166"/>
+      <path d="M218 218L126 276M218 242l112 70M218 274l-56 92M218 186l70-74M218 166l-38-82"/>
     </g>
-    <g fill="#dfffee" stroke="#67dda0" stroke-width="2">
-      <circle cx="49" cy="136" r="6"/><circle cx="113" cy="58" r="6"/>
-      <circle cx="278" cy="69" r="6"/><circle cx="371" cy="174" r="6"/>
-      <circle cx="291" cy="318" r="6"/><circle cx="91" cy="302" r="6"/>
+    <g stroke="#8bd8ab" stroke-width="5">
+      <path d="M126 276l-54 22M126 276l-22 54M330 312l62 16M330 312l-10 58"/>
+      <path d="M162 366l-46 34M162 366l8 42M288 112l42-34M288 112l14-46"/>
+      <path d="M180 84l-26-34M180 84l22-42"/>
     </g>
-    <g fill="none" stroke="#71e2a4" stroke-opacity=".42" stroke-width="2">
-      <path d="M49 136L113 58 205 190 278 69 371 174 291 318 205 190 91 302 49 136"/>
+    <g stroke="#70bf94" stroke-width="2.5">
+      <path d="M70 298l-36 18M104 330l-26 28M392 328l30 22M320 370l35 16"/>
+      <path d="M330 78l28-18M302 66l-10-29M154 50l-24-19M202 42l12-32"/>
     </g>
-    <g stroke="#d8ffea" stroke-linecap="round" fill="none">
-      <path d="M205 360V164" stroke-width="10"/>
-      <path d="M205 198L132 246M205 224l91 57M205 260l-54 70M205 176l58-66" stroke="#a5ebbf" stroke-width="7"/>
-      <path d="M132 246l-42 18M296 281l49 6M151 330l-38 35M263 110l28-33" stroke="#8cdbab" stroke-width="4"/>
+
+    <!-- Copas como contornos botânicos discretos, não como bolhas generativas. -->
+    <g stroke="#6bc994" stroke-width="3" fill="#286f50" fill-opacity=".35">
+      <path d="M74 263c-34-18-37-64-5-82 3-40 48-59 78-31 31-19 74 4 72 42 30 23 11 70-26 76-26 28-83 25-119-5Z"/>
+      <path d="M136 154c-12-38 18-72 54-68 20-38 78-26 82 18 36 9 43 60 12 79-9 39-65 52-92 20-30 15-65-14-56-49Z"/>
+      <path d="M260 190c-7-38 28-68 62-54 26-35 79-5 70 34 31 24 16 70-22 78-15 36-71 34-89 0-37 0-54-34-21-58Z"/>
+      <path d="M207 259c-14-35 15-70 49-64 21-34 76-9 71 31 33 23 17 71-22 78-17 37-70 32-87-1-35 2-51-24-11-44Z"/>
     </g>
-    <g fill="url(#canopy)">
-      <circle cx="127" cy="128" r="57"/><circle cx="200" cy="87" r="78"/>
-      <circle cx="281" cy="126" r="64"/><circle cx="132" cy="188" r="66"/>
-      <circle cx="253" cy="192" r="75"/><circle cx="199" cy="160" r="84"/>
+    <g fill="#b8efcb" stroke="none">
+      <path d="M60 243l7-12 7 12-7 12Z"/><path d="M108 181l7-12 7 12-7 12Z"/>
+      <path d="M178 116l7-12 7 12-7 12Z"/><path d="M252 157l7-12 7 12-7 12Z"/>
+      <path d="M324 210l7-12 7 12-7 12Z"/><path d="M257 276l7-12 7 12-7 12Z"/>
     </g>
-    <g fill="#e4fff0" opacity=".7">
-      <circle cx="112" cy="115" r="5"/><circle cx="180" cy="65" r="5"/>
-      <circle cx="251" cy="104" r="5"/><circle cx="155" cy="165" r="5"/>
-      <circle cx="238" cy="174" r="5"/>
+
+    <!-- Escala e legenda da prancha. -->
+    <g stroke="#b6efca" stroke-width="2" opacity=".72">
+      <path d="M470 94V384M462 94h16M462 384h16M462 239h16"/>
+      <path d="M418 422h96M418 414v16M466 414v16M514 414v16"/>
     </g>
-    <g fill="#a8f5c9" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing=".16em">
-      <text x="-4" y="102">MAPA</text><text x="330" y="226">DADOS</text><text x="-12" y="360">EVIDÊNCIA</text>
+    <g fill="#a9e9c2" stroke="none" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing=".12em">
+      <text x="444" y="88">ALTURA</text><text x="430" y="247">EIXO</text><text x="418" y="448">GRADE  /  3 m</text>
+      <text x="28" y="424">AMOSTRA 01</text><text x="28" y="446">CAMADA VEGETAL</text>
     </g>
   </g>
 
   <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="86" y="90" fill="#9ce9c0" font-size="18" font-weight="600" letter-spacing=".24em">ECOSSISTEMA DEMETER</text>
-    <text x="82" y="188" fill="#f2fff7" font-size="78" font-weight="700">Marcello Portela</text>
-    <text x="88" y="244" fill="#a6ecc4" font-size="31">Engenharia florestal + software</text>
-    <text x="88" y="292" fill="#daf7e6" fill-opacity=".9" font-size="21">Geotecnologias · dados · produtos digitais · validação computacional</text>
-    <rect x="86" y="354" width="474" height="48" rx="24" fill="#8af0b0" fill-opacity=".12" stroke="#91edb8" stroke-opacity=".35"/>
-    <text x="112" y="385" fill="#e6fff0" font-size="16" font-weight="600" letter-spacing=".11em">LOCAL-FIRST  /  RASTREÁVEL  /  HONESTO</text>
+    <text x="86" y="92" fill="#9de2b9" font-size="17" font-weight="600" letter-spacing=".24em">ECOSSISTEMA DEMETER</text>
+    <text x="82" y="190" fill="#effff5" font-size="76" font-weight="700">Marcello Portela</text>
+    <text x="88" y="246" fill="#a7e7bf" font-size="31">Engenharia florestal + software</text>
+    <text x="88" y="296" fill="#d8f5e3" font-size="21">GIS · dados · produtos digitais · validação computacional</text>
+    <path d="M88 345H590" stroke="#74c797" stroke-opacity=".6" stroke-width="2"/>
+    <text x="88" y="382" fill="#e1fbed" font-size="16" font-weight="600" letter-spacing=".12em">MAPA  /  INVENTÁRIO  /  EVIDÊNCIA</text>
+    <text x="88" y="426" fill="#a9ddbb" font-size="17">Sistemas úteis, rastreáveis e honestos sobre seus limites.</text>
   </g>
 </svg>
