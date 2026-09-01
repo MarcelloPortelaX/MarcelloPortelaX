@@ -1,25 +1,50 @@
 <p align="center">
-  <img src="assets/profile-cover.svg" width="100%" alt="Marcello Portela — ecossistema Demeter">
+  <a href="assets/demeter-ciufla-demo.mp4">
+    <img src="assets/demeter-ciufla-demo.gif" width="100%" alt="Demonstração do DemeterCIUFLA: povoamento virtual, auditoria espacial e percurso no Unreal Engine">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://marcelloportelax.github.io/DemeterRealm/"><strong>Explorar a vitrine ao vivo →</strong></a>
+  <a href="assets/demeter-ciufla-demo.mp4"><strong>Assistir à demonstração completa →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://marcelloportelax.github.io/DemeterRealm/">Explorar a vitrine ao vivo</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/MarcelloPortelaX/DemeterGIS">ver código validado</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/MarcelloPortelaX/DemeterCIUFLA">ver evidências</a>
+  &nbsp;·&nbsp;
+  <a href="https://br.linkedin.com/in/marcello-portela-5097673b2">LinkedIn</a>
 </p>
 
 <h1 align="center">Marcello Portela</h1>
 
 <p align="center">
-  Engenharia florestal, geotecnologias, dados e software aplicado.
+  Graduando em Engenharia Florestal na UFLA · manejo, silvicultura de precisão, geotecnologias e software aplicado.
 </p>
 
-Desenvolvo sistemas que conectam dados territoriais e florestais a decisões
-práticas. Meu trabalho passa por quatro perguntas: os dados têm origem clara? o
-fluxo funciona no ambiente real? o resultado pode ser auditado? o produto sabe
-explicar seus próprios limites?
+Sou graduando em Engenharia Florestal na UFLA e estagiário no LEMAF, com foco em
+manejo, silvicultura de precisão e povoamentos de eucalipto. Atuo na interface entre
+inventário, sensoriamento remoto e ciência de dados. Antes da floresta, passei por
+Administração Pública e Ciências Econômicas; hoje uso essa
+base de gestão, análise de cenários e planejamento para construir ferramentas que
+ajudem outras pessoas a pensar e decidir melhor.
+
+No Projeto Demeter, transformo perguntas florestais em software: do dado biométrico
+e geoespacial à simulação, visualização e validação. Meu trabalho combina pesquisa,
+extensão, liderança e implementação — com C++, Unreal Engine, Python, SIG e
+documentação como partes do mesmo raciocínio.
+
+Começo definindo a pergunta, o público e o limite da decisão. Em seguida localizo a
+fonte canônica, separo dado real de fixture, construo a menor mudança reversível,
+valido o comportamento específico e registro o que ainda não foi demonstrado.
+
+## Contexto que levo para o código
+
+No LEMAF, trabalho com manejo, inventário e dados florestais; no NEMAF, coordeno
+comunicação técnico-científica; na Enactus UFLA, participo da gestão e do Projeto
+Recriar. Também integrei a organização do VII MensuFlor e o Bootcamp de Ideação do
+IpêTech/UFLA. Essas experiências me ensinaram a traduzir perguntas entre áreas,
+alinhar pessoas e transformar uma ideia em entrega verificável.
 
 ## Projetos em destaque
 
@@ -27,25 +52,25 @@ explicar seus próprios limites?
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MarcelloPortelaX/DemeterGIS">DemeterGIS</a></h3>
-      <p>GIS desktop local-first para camadas, propriedades, geoprocessamento e exportação auditável.</p>
+      <p>GIS desktop local-first que simplifica camadas, propriedades e operações geoespaciais sem esconder a proveniência da exportação.</p>
       <sub>Electron · React · Leaflet · SQLite · GeoPackage</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MarcelloPortelaX/DemeterCarbono">DemeterCarbono</a></h3>
-      <p>Triagem preliminar de propriedades para restauração, com evidência, sincronização e guardrails científicos.</p>
+      <p>Aplicativo de triagem preliminar para organizar evidências de restauração e carbono, com sincronização e limites científicos explícitos.</p>
       <sub>Expo · React Native · FastAPI · PostGIS · OpenAPI</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MarcelloPortelaX/DemeterDashboard">DemeterDashboard</a></h3>
-      <p>Pipeline analítico para inventário, estrutura florestal, carbono, qualidade e anomalias.</p>
+      <p>Pipeline analítico que torna inventários, estrutura florestal, carbono e anomalias legíveis, comparáveis e exportáveis.</p>
       <sub>Python · Dash · Plotly · pandas · scikit-learn</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MarcelloPortelaX/DemeterCIUFLA">DemeterCIUFLA</a></h3>
-      <p>Validação computacional de um povoamento florestal virtual estocástico, com evidência input-output.</p>
-      <sub>Unreal Engine 5.5 · biometria · reprodutibilidade</sub>
+      <p>Validação computacional do Projeto Demeter: um povoamento florestal virtual estocástico com evidência input-output.</p>
+      <sub>Unreal Engine 5.5 · C++ · biometria · reprodutibilidade</sub>
     </td>
   </tr>
 </table>
@@ -59,34 +84,36 @@ explicar seus próprios limites?
 | DemeterDashboard | Pipeline de métricas, validação e exportação | Dados demonstrativos para análise local |
 | DemeterCIUFLA | 513 entradas, 490 fustes, 23 falhas preservadas | Povoamento virtual estocástico auditável |
 
-## Como penso os produtos
+## Como trabalho
 
-- **rastreabilidade antes de ornamentação:** cada indicador precisa de origem,
-  unidade e premissa;
-- **local-first quando faz sentido:** o software deve continuar útil sem
-  depender de uma conexão permanente;
-- **validação proporcional:** testes e evidências acompanham o que o produto
-  realmente afirma;
-- **limites visíveis:** uma demonstração honesta é mais útil que uma promessa
-  impossível de reproduzir.
+- **pergunta antes da ferramenta:** defino o problema, o público e o limite da decisão antes de escolher a tecnologia;
+- **fonte antes da narrativa:** localizo a fonte canônica e separo dado real, dado demonstrativo e hipótese;
+- **mudança reversível:** prefiro entregas pequenas, testáveis e fáceis de revisar;
+- **validação proporcional:** verifico primeiro o comportamento específico, depois a integração e a apresentação;
+- **gates claros:** paro quando falta evidência, em vez de transformar intenção em resultado;
+- **raciocínio legível:** registro decisões, trade-offs e pendências para que outra pessoa consiga acompanhar o caminho.
 
 ## Ferramentas
 
 ```text
 Geoprocessamento       Electron / React       Python / FastAPI
 Inventário florestal   SQLite / PostGIS       Dash / Plotly
-Unreal Engine           TypeScript / OpenAPI  Testes automatizados
+Unreal Engine 5 + C++  TypeScript / OpenAPI   Testes automatizados
 Visualização científica e documentação técnica
 ```
 
 ## Autoria
 
-Sou o autor computacional dos projetos apresentados aqui: arquitetura,
-implementação, integração, testes, validação e curadoria técnica. Dados de
-origem, modelos científicos e componentes de terceiros permanecem identificados
-separadamente em cada repositório.
+Sou o autor computacional dos projetos públicos apresentados aqui. Minha
+contribuição cobre definição de escopo, arquitetura, implementação, integração,
+testes, auditoria e curadoria técnica. Inventários de origem, modelos científicos,
+orientação docente e componentes de terceiros permanecem identificados
+separadamente; cada repositório declara o que é demonstração, o que é validação e
+o que ainda depende de dados ou orientação externa.
 
 <p align="center">
   <a href="https://marcelloportelax.github.io/DemeterRealm/"><strong>DemeterRealm</strong></a>
   &nbsp;·&nbsp; uma apresentação visual do ecossistema público
+  &nbsp;·&nbsp;
+  <a href="https://br.linkedin.com/in/marcello-portela-5097673b2">perfil profissional</a>
 </p>
