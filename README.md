@@ -23,11 +23,8 @@
 </p>
 
 Sou graduando em Engenharia Florestal na UFLA e estagiário no LEMAF, com foco em
-manejo, silvicultura de precisão e povoamentos de eucalipto. Atuo na interface entre
-inventário, sensoriamento remoto e ciência de dados. Antes da floresta, passei por
-Administração Pública e Ciências Econômicas; hoje uso essa
-base de gestão, análise de cenários e planejamento para construir ferramentas que
-ajudem outras pessoas a pensar e decidir melhor.
+manejo, silvicultura de precisão e otimização. Atuo na interface entre
+inventário, sensoriamento remoto e ciência de dados. 
 
 No Projeto Demeter, transformo perguntas florestais em software: do dado biométrico
 e geoespacial à simulação, visualização e validação. Meu trabalho combina pesquisa,
