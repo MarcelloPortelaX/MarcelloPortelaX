@@ -1,50 +1,58 @@
-<a href="https://marcelloportelax.github.io/DemeterRealm/"><img src="assets/mata.png" width="100%" alt="Marcello Portela — Engenharia Florestal. Inventário florestal, mapas e simulação. Abrir a árvore interativa do DemeterRealm."></a>
+<a href="https://demeterkit.vercel.app/"><img src="assets/caderno.webp" width="100%" alt="Marcello Portela, Engenharia Florestal na UFLA. O caderno do DemeterKit se abre e uma árvore cresce na página."></a>
 
 <p align="center">
-  <a href="https://demeterkit.vercel.app/"><strong>Conheça o DemeterKit</strong></a> &nbsp; · &nbsp;
-  <a href="https://marcelloportelax.github.io/DemeterRealm/">Explore a árvore interativa</a> &nbsp; · &nbsp;
+  <a href="https://demeterkit.vercel.app/"><strong>DemeterKit</strong></a> &nbsp; · &nbsp;
+  <a href="https://marcelloportelax.github.io/DemeterRealm/">Árvore interativa</a> &nbsp; · &nbsp;
   <a href="https://br.linkedin.com/in/marcello-portela-5097673b2">LinkedIn</a>
 </p>
 
-Sou o Marcello, graduando em **Engenharia Florestal na Universidade Federal de Lavras** e estagiário no LEMAF. Trabalho com manejo e inventário florestal. Gosto de acompanhar o caminho de uma medida, desde a árvore onde foi tomada até o mapa, a tabela ou a decisão de manejo em que ela vai entrar.
+Sou o Marcello. Estudo **Engenharia Florestal na UFLA** e faço estágio no LEMAF, em Lavras. Trabalho com manejo e inventário florestal e gosto de programar. Às vezes isso dá em um aplicativo de campo. Outras vezes, em uma floresta inteira dentro do Unreal.
 
-Nos últimos meses, tenho explorado esse caminho em duas direções. No **DemeterKit**, construo uma floresta virtual para praticar inventário. No **DemeterCarbono**, levei o mapa para o celular, pensando em quem precisa registrar uma área mesmo quando o sinal acaba.
+## DemeterKit · Inventário em uma floresta virtual
 
-## DemeterKit · Uma aula dentro da floresta
+<a href="https://demeterkit.vercel.app/#atlas"><img src="assets/mirante.webp" width="48%" alt="Vista do lago e dos talhões a partir do Mirante Norte"></a><a href="https://demeterkit.vercel.app/#experiencia"><img src="assets/drone.webp" width="48%" alt="Drone em voo entre as árvores no DemeterKit"></a>
 
-<a href="https://demeterkit.vercel.app/#atlas"><img src="assets/mirante.webp" width="49%" alt="Vista do lago e dos talhões a partir do Mirante Norte"></a>
-<a href="https://demeterkit.vercel.app/#experiencia"><img src="assets/drone.webp" width="49%" alt="Drone em voo entre as árvores no DemeterKit"></a>
+No **DemeterKit**, o caderno que você viu abrir lá em cima faz parte da aula. É nele que o aluno acompanha o roteiro e consulta os registros enquanto percorre a floresta.
 
-No simulador, você pode sobrevoar um talhão com o drone e delimitar a área de estudo. Quando chega perto de uma árvore, a escala muda. **Em que ponto do tronco você mediria o diâmetro?**
+Desenvolvo o simulador em **C++ e Unreal Engine 5**. São 34 aulas e 10 talhões de *Pinus* para explorar. Dá para sobrevoar a área com o drone, instalar parcelas, medir árvores e levar os dados para análise.
 
-Desenvolvo o DemeterKit em **C++ e Unreal Engine 5**. O curso tem 34 aulas e o cenário reúne 10 talhões de *Pinus*. Dá para instalar parcelas, medir diâmetro e altura, consultar o caderno de campo e exportar os registros para análise.
+[Atlas florestal](https://demeterkit.vercel.app/#atlas) · [Vídeos do simulador](https://demeterkit.vercel.app/#experiencia) · [Aulas](https://demeterkit.vercel.app/#curso)
 
-[Explorar o atlas](https://demeterkit.vercel.app/#atlas) · [Ver o simulador em ação](https://demeterkit.vercel.app/#experiencia) · [Conhecer as aulas](https://demeterkit.vercel.app/#curso)
+### E as árvores que faltam?
 
-## [DemeterCarbono](https://github.com/MarcelloPortelaX/DemeterCarbono) · TypeScript no celular
+No [DemeterCIUFLA](https://github.com/MarcelloPortelaX/DemeterCIUFLA), trabalhei com 513 registros. A cena precisava ter **490 fustes e 23 posições vazias**. Essas posições representavam falhas de plantio simuladas. Parte da validação foi conferir se o povoamento virtual preservava também essas ausências.
 
-O Carbono foi minha experiência com **TypeScript, React Native e Expo** no desenvolvimento mobile. Um dos desafios foi permitir que alguém desenhasse o perímetro de uma propriedade, registrasse evidências sem internet e sincronizasse tudo depois.
+[Assistir à demonstração](assets/demeter-ciufla-demo.mp4) · [Ver o estudo](https://github.com/MarcelloPortelaX/DemeterCIUFLA)
 
-<a href="https://github.com/MarcelloPortelaX/DemeterCarbono"><img src="https://raw.githubusercontent.com/MarcelloPortelaX/DemeterCarbono/main/docs/DESIGN_PREVIEW.png" width="100%" alt="Prévia do DemeterCarbono com cadastro, desenho do perímetro e triagem de uma área piloto"></a>
+## Mapas, inventário e desenvolvimento mobile
 
-O aplicativo ajuda a identificar áreas candidatas à restauração florestal e à agrofloresta. Essa triagem é preliminar e não certifica créditos de carbono.
+**[DemeterCarbono](https://github.com/MarcelloPortelaX/DemeterCarbono) · TypeScript, React Native e Expo**
 
-## [DemeterCIUFLA](https://github.com/MarcelloPortelaX/DemeterCIUFLA) · Da tabela à floresta virtual
+Foi aqui que explorei o desenvolvimento para celular. Uma questão prática orientou o trabalho com o mapa. Se a conexão cair no meio da visita, como continuar o cadastro? No Carbono, dá para delimitar a propriedade e reunir evidências offline para sincronizar depois. O aplicativo faz uma triagem inicial de áreas para restauração e agrofloresta.
 
-Como conferir se a floresta que aparece na tela corresponde aos dados de entrada? Nesse experimento, até os espaços vazios importavam. Dos **513 registros**, 490 deram origem a fustes e 23 representavam falhas hipotéticas de plantio. Conferi se essas posições continuavam vazias na simulação.
+**[DemeterGIS](https://github.com/MarcelloPortelaX/DemeterGIS) · Electron, React e Leaflet**
 
-<a href="assets/demeter-ciufla-demo.mp4"><img src="assets/demeter-ciufla-demo.gif" width="100%" alt="Demonstração do povoamento virtual e da conferência espacial no Unreal Engine"></a>
+No desktop, coloquei o mapa e a tabela de atributos lado a lado para consultar as propriedades, organizar camadas e trabalhar com arquivos locais.
 
-[Ver o vídeo completo](assets/demeter-ciufla-demo.mp4) · [Consultar o método e os resultados](https://github.com/MarcelloPortelaX/DemeterCIUFLA)
+**[DemeterDashboard](https://github.com/MarcelloPortelaX/DemeterDashboard) · Python, Dash e Plotly**
 
-## Outros projetos que desenvolvo
+Aqui o ponto de partida é a planilha de inventário. Uso os gráficos para comparar a estrutura dos povoamentos e investigar medidas que destoam das demais.
 
-- **[DemeterGIS](https://github.com/MarcelloPortelaX/DemeterGIS)** — Reuni o mapa, as camadas e a tabela de atributos em um aplicativo desktop para trabalhar com dados locais. Usei Electron, React, Leaflet e SQLite.
-- **[DemeterDashboard](https://github.com/MarcelloPortelaX/DemeterDashboard)** — Uso Python, Dash e Plotly para explorar inventários, comparar a estrutura dos povoamentos e investigar valores fora do padrão.
-- **[DemeterRealm](https://github.com/MarcelloPortelaX/DemeterRealm)** — Em vez de um menu convencional, desenhei uma árvore que cresce na tela. Cada ramo leva a um projeto. A [versão interativa](https://marcelloportelax.github.io/DemeterRealm/) usa JavaScript e Canvas.
+## Desenhos que se movem
+
+No [DemeterRealm](https://github.com/MarcelloPortelaX/DemeterRealm), usei JavaScript e Canvas para transformar uma árvore em navegação. Dá para [acompanhar o crescimento e explorar os projetos](https://marcelloportelax.github.io/DemeterRealm/). Também tenho experimentado outras formas de desenhar com código.
+
+<p align="center">
+  <img src="assets/lilium.webp" width="46%" alt="Lilium, animação de um lírio violeta que cresce e abre as pétalas">
+  <img src="assets/portal.webp" width="46%" alt="Arcane Cam, prévia isolada do portal esmeralda em movimento">
+</p>
+
+**Lilium** · Para animar a abertura de um lírio, modelei a curvatura de cada pétala em JavaScript. As pétalas se abrem em tempos ligeiramente diferentes.
+
+**Arcane Cam** · Experimentei usar a mão como controle para efeitos de webcam com MediaPipe. Desenhar um círculo com o indicador aciona o portal verde. Aqui deixei só a animação do efeito.
 
 ## Na UFLA
 
-Além do estágio no LEMAF, coordeno a comunicação técnico-científica do NEMAF e participo da gestão da Enactus UFLA e do Projeto Recriar. Também fiz parte da organização do VII MensuFlor.
+Coordeno a comunicação técnico-científica do NEMAF e participo da gestão da Enactus UFLA e do Projeto Recriar. Também ajudei a organizar o VII MensuFlor.
 
-Se você trabalha com inventário, ensino ou geotecnologias, [vamos conversar pelo LinkedIn](https://br.linkedin.com/in/marcello-portela-5097673b2).
+[Vamos conversar pelo LinkedIn](https://br.linkedin.com/in/marcello-portela-5097673b2)
